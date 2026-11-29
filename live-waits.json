@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogueUpdatedAt": "2026-11-28T21:19:01.078163Z",
-  "updatedAt": "2026-11-29T20:58:06.453687Z",
+  "updatedAt": "2026-11-29T20:59:42.324301Z",
   "attribution": "Powered by Queue-Times.com",
   "attributionUrl": "https://queue-times.com/",
   "weatherAttributionUrl": "https://open-meteo.com/",
@@ -11,7 +11,7 @@
       "provider": "queue-times",
       "parkId": "land",
       "providerParkId": 274,
-      "fetchedAt": "2026-11-29T20:58:06.343182Z",
+      "fetchedAt": "2026-11-29T20:59:42.159401Z",
       "sourceUrl": "https://queue-times.com/parks/274/queue_times.json",
       "attributionUrl": "https://queue-times.com/",
       "rides": [
@@ -308,7 +308,7 @@
       "provider": "queue-times",
       "parkId": "sea",
       "providerParkId": 275,
-      "fetchedAt": "2026-11-29T20:58:06.453483Z",
+      "fetchedAt": "2026-11-29T20:59:42.324068Z",
       "sourceUrl": "https://queue-times.com/parks/275/queue_times.json",
       "attributionUrl": "https://queue-times.com/",
       "rides": [
