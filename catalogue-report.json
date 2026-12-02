@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "status": "failed",
-  "checkedAt": "2026-12-01T21:15:34.767738Z",
+  "checkedAt": "2026-12-02T21:11:11.627386Z",
   "lastKnownCatalogueUsed": true,
   "changed": [],
   "newFacilities": [],
   "dpaReview": [],
   "sourceErrors": [
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/show/",
+      "message": "HTTP Error 403: Forbidden"
+    },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/attraction/",
       "message": "HTTP Error 403: Forbidden"
@@ -16,15 +20,11 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tdl/show/",
+      "url": "https://www.tokyodisneyresort.jp/tdl/restaurant/list/",
       "message": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/stop/",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tdl/restaurant/list/",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -36,11 +36,15 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://www.tokyodisneyresort.jp/tds/attraction/",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar.html",
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tds/attraction/",
+      "url": "https://www.tokyodisneyresort.jp/tds/restaurant/list/",
       "message": "HTTP Error 403: Forbidden"
     },
     {
@@ -52,19 +56,15 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tds/restaurant/list/",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://www.tokyodisneyresort.jp/tds/event.html",
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
+      "url": "https://www.tokyodisneyresort.jp/tds/monthly/stop/",
       "message": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tds/monthly/stop/",
+      "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
       "message": "HTTP Error 403: Forbidden"
     },
     {

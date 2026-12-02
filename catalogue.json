@@ -136827,19 +136827,11 @@
     }
   ],
   "foodMenuUpdate": {
-    "checkedOn": "2026-12-02",
-    "checkedAt": "2026-12-01T21:16:09.874005Z",
+    "checkedOn": "2026-12-03",
+    "checkedAt": "2026-12-02T21:11:45.990725Z",
     "checked": 126,
     "updated": 0,
     "errors": [
-      {
-        "activityId": "land-restaurant-313",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-cafe-304",
-        "reason": "HTTP Error 403: Forbidden"
-      },
       {
         "activityId": "land-cafe-316",
         "reason": "HTTP Error 403: Forbidden"
@@ -136849,15 +136841,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-cafe-321",
+        "activityId": "land-restaurant-313",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-331",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-popcorn-374",
+        "activityId": "land-cafe-304",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136865,11 +136853,15 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-restaurant-338",
+        "activityId": "land-popcorn-374",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-305",
+        "activityId": "land-snack-331",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-cafe-321",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136877,19 +136869,15 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "land-snack-305",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-restaurant-338",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "land-restaurant-318",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-restaurant-344",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-350",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-popcorn-369",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136897,11 +136885,23 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-cafe-290",
+        "activityId": "land-popcorn-369",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-snack-350",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-restaurant-344",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
         "activityId": "land-snack-364",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-cafe-290",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136913,6 +136913,14 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "land-snack-317",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-restaurant-357",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "land-snack-363",
         "reason": "HTTP Error 403: Forbidden"
       },
@@ -136921,11 +136929,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-restaurant-357",
+        "activityId": "land-snack-311",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-317",
+        "activityId": "land-snack-328",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136937,11 +136945,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-328",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-311",
+        "activityId": "land-restaurant-323",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136949,7 +136953,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-restaurant-323",
+        "activityId": "land-snack-495",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136957,19 +136961,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-495",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "land-snack-333",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-330",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-334",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136977,7 +136969,19 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "land-snack-334",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-snack-330",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "land-snack-499",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-snack-322",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -136989,10 +136993,6 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-322",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "land-snack-337",
         "reason": "HTTP Error 403: Forbidden"
       },
@@ -137001,15 +137001,19 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-popcorn-368",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "land-restaurant-336",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "land-popcorn-368",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "land-snack-397",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-snack-345",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137021,7 +137025,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-345",
+        "activityId": "land-popcorn-371",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-snack-391",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137033,11 +137041,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-popcorn-371",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-391",
+        "activityId": "land-snack-354",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137045,23 +137049,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-snack-354",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-snack-390",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "land-popcorn-376",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "land-restaurant-353",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "land-popcorn-378",
+        "activityId": "land-snack-390",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137073,7 +137065,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-cafe-411",
+        "activityId": "land-popcorn-378",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "land-restaurant-353",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137081,15 +137077,23 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-403",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "sea-restaurant-412",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "sea-cafe-411",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-restaurant-403",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "sea-restaurant-441",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-restaurant-425",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137101,11 +137105,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-425",
+        "activityId": "sea-popcorn-474",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-popcorn-474",
+        "activityId": "sea-snack-450",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137117,11 +137121,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-450",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-461",
+        "activityId": "sea-restaurant-451",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137133,11 +137133,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-451",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-restaurant-413",
+        "activityId": "sea-snack-461",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137145,11 +137141,19 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "sea-popcorn-490",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "sea-snack-410",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-popcorn-490",
+        "activityId": "sea-restaurant-413",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-restaurant-418",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137161,23 +137165,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-418",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "sea-restaurant-463",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-popcorn-479",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-restaurant-400",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-416",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137185,7 +137173,15 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-446",
+        "activityId": "sea-popcorn-479",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-416",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-restaurant-400",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137201,7 +137197,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-restaurant-429",
+        "activityId": "sea-restaurant-446",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137209,19 +137205,19 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-448",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
         "activityId": "sea-snack-493",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-430",
+        "activityId": "sea-restaurant-429",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-423",
+        "activityId": "sea-snack-448",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-430",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137233,11 +137229,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-popcorn-472",
+        "activityId": "sea-snack-423",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-440",
+        "activityId": "sea-popcorn-472",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137249,7 +137245,7 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-454",
+        "activityId": "sea-snack-440",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137261,19 +137257,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "sea-snack-454",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "sea-snack-481",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-483",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-460",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-457",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137281,15 +137269,19 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
+        "activityId": "sea-snack-457",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-460",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-483",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
         "activityId": "sea-restaurant-456",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-snack-484",
-        "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "activityId": "sea-popcorn-476",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137297,11 +137289,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-465",
+        "activityId": "sea-popcorn-476",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-469",
+        "activityId": "sea-snack-484",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137313,7 +137305,11 @@
         "reason": "HTTP Error 403: Forbidden"
       },
       {
-        "activityId": "sea-snack-485",
+        "activityId": "sea-snack-465",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-469",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137326,6 +137322,10 @@
       },
       {
         "activityId": "sea-popcorn-480",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "activityId": "sea-snack-485",
         "reason": "HTTP Error 403: Forbidden"
       },
       {
@@ -137496,9 +137496,13 @@
   },
   "updateStatus": "failed",
   "refreshAttempt": {
-    "checkedAt": "2026-12-01T21:15:34.767738Z",
+    "checkedAt": "2026-12-02T21:11:11.627386Z",
     "status": "failed",
     "sourceErrors": [
+      {
+        "url": "https://www.tokyodisneyresort.jp/tdl/show/",
+        "message": "HTTP Error 403: Forbidden"
+      },
       {
         "url": "https://www.tokyodisneyresort.jp/tdl/attraction/",
         "message": "HTTP Error 403: Forbidden"
@@ -137508,15 +137512,11 @@
         "message": "HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://www.tokyodisneyresort.jp/tdl/show/",
+        "url": "https://www.tokyodisneyresort.jp/tdl/restaurant/list/",
         "message": "HTTP Error 403: Forbidden"
       },
       {
         "url": "https://www.tokyodisneyresort.jp/tdl/monthly/stop/",
-        "message": "HTTP Error 403: Forbidden"
-      },
-      {
-        "url": "https://www.tokyodisneyresort.jp/tdl/restaurant/list/",
         "message": "HTTP Error 403: Forbidden"
       },
       {
@@ -137528,11 +137528,15 @@
         "message": "HTTP Error 403: Forbidden"
       },
       {
+        "url": "https://www.tokyodisneyresort.jp/tds/attraction/",
+        "message": "HTTP Error 403: Forbidden"
+      },
+      {
         "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar.html",
         "message": "HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://www.tokyodisneyresort.jp/tds/attraction/",
+        "url": "https://www.tokyodisneyresort.jp/tds/restaurant/list/",
         "message": "HTTP Error 403: Forbidden"
       },
       {
@@ -137544,19 +137548,15 @@
         "message": "HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://www.tokyodisneyresort.jp/tds/restaurant/list/",
-        "message": "HTTP Error 403: Forbidden"
-      },
-      {
         "url": "https://www.tokyodisneyresort.jp/tds/event.html",
         "message": "HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
+        "url": "https://www.tokyodisneyresort.jp/tds/monthly/stop/",
         "message": "HTTP Error 403: Forbidden"
       },
       {
-        "url": "https://www.tokyodisneyresort.jp/tds/monthly/stop/",
+        "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
         "message": "HTTP Error 403: Forbidden"
       },
       {
