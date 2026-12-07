@@ -1,51 +1,6 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "changed": [
-    {
-      "id": "land-greeting-908",
-      "name": "メインストリート・ハウス前（キャラクターグリーティング）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-916",
-      "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-917",
-      "name": "ウッドチャック・グリーティングトレイル（デイジー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-909",
-      "name": "ミッキーの家とミート・ミッキー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-890",
-      "name": "ミニーのスタイルスタジオ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
     {
       "id": "land-parade-7003",
       "name": "トイズ・ワンダラス・クリスマス！",
@@ -61,6 +16,7 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -70,6 +26,7 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -88,6 +45,7 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -97,6 +55,7 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -106,6 +65,57 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-908",
+      "name": "メインストリート・ハウス前（キャラクターグリーティング）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-916",
+      "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-917",
+      "name": "ウッドチャック・グリーティングトレイル（デイジー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-909",
+      "name": "ミッキーの家とミート・ミッキー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-890",
+      "name": "ミニーのスタイルスタジオ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -115,6 +125,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -124,6 +135,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -133,6 +145,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -142,6 +155,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -151,6 +165,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -160,6 +175,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -169,6 +185,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -178,6 +195,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -187,6 +205,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -196,6 +215,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -205,6 +225,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -214,6 +235,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -223,6 +245,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -232,6 +255,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -241,6 +265,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -250,6 +275,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -259,6 +285,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -268,6 +295,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -277,6 +305,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -286,6 +315,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -295,6 +325,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -304,6 +335,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -313,6 +345,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -322,6 +355,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -331,6 +365,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -340,6 +375,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -349,6 +385,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -358,6 +395,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -367,6 +405,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -376,6 +415,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -385,6 +425,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -394,6 +435,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -403,6 +445,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -412,28 +455,8 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-shop-513",
-      "name": "グランドエンポーリアム",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-shop-500",
-      "name": "ワールドバザール・コンフェクショナリー",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-shop-556",
-      "name": "ギャグファクトリー／ファイブ・アンド・ダイム",
-      "fields": [
-        "checkedOn"
       ]
     },
     {
@@ -441,6 +464,7 @@
       "name": "アイスクリームコーン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -449,9 +473,9 @@
       "id": "land-restaurant-300",
       "name": "イーストサイド・カフェ",
       "fields": [
-        "windows",
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -461,6 +485,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -470,6 +495,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -478,6 +504,7 @@
       "name": "センターストリート・コーヒーハウス",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -487,6 +514,7 @@
       "name": "リフレッシュメントコーナー",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -497,6 +525,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -532,6 +561,7 @@
       "name": "フードブース（トゥモローランド側）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -542,6 +572,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -551,6 +582,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -559,6 +591,7 @@
       "name": "クリスタルパレス・レストラン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -568,6 +601,7 @@
       "name": "ザ・ガゼーボ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -578,6 +612,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -586,6 +621,7 @@
       "name": "スクウィーザーズ・トロピカル・ジュースバー",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -596,6 +632,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -605,6 +642,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -614,6 +652,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -629,6 +668,7 @@
       "name": "ボイラールーム・バイツ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -638,6 +678,7 @@
       "name": "ポリネシアンテラス・レストラン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -646,6 +687,7 @@
       "name": "ロイヤルストリート・ベランダ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -655,6 +697,7 @@
       "name": "ポップコーンワゴン（カフェ・オーリンズ前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -664,6 +707,7 @@
       "name": "ポップコーンワゴン（ザ・ガゼーボ横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -673,6 +717,7 @@
       "name": "カウボーイ・クックハウス",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -683,6 +728,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -690,8 +736,8 @@
       "id": "land-restaurant-336",
       "name": "ザ・ダイヤモンドホースシュー",
       "fields": [
-        "windows",
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -702,6 +748,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -710,6 +757,7 @@
       "name": "プラザパビリオン・レストラン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -719,6 +767,7 @@
       "name": "ペコスビル・カフェ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -729,6 +778,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -737,6 +787,7 @@
       "name": "ポップコーンワゴン（トレーディングポスト横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -747,6 +798,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -755,6 +807,7 @@
       "name": "ラケッティのラクーンサルーン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -764,6 +817,7 @@
       "name": "キャプテンフックス・ギャレー",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -772,9 +826,9 @@
       "id": "land-restaurant-349",
       "name": "クイーン・オブ・ハートのバンケットホール",
       "fields": [
-        "windows",
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -783,6 +837,7 @@
       "name": "トルバドールタバン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -793,6 +848,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -801,6 +857,7 @@
       "name": "マジカルマーケット",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -811,6 +868,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -819,6 +877,7 @@
       "name": "ル・フウズ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -829,6 +888,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -837,6 +897,7 @@
       "name": "ポップコーンワゴン（イッツ・ア・スモールワールド前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -846,6 +907,7 @@
       "name": "ポップコーンワゴン（プーさんのハニーハント前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -870,6 +932,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -878,6 +941,7 @@
       "name": "トゥーンポップ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -888,6 +952,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -896,6 +961,7 @@
       "name": "ポップ・ア・ロット・ポップコーン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -906,6 +972,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -922,6 +989,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -938,6 +1006,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -946,6 +1015,7 @@
       "name": "プラズマ・レイズ・ダイナー",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -962,8 +1032,30 @@
       "name": "ポップコーンワゴン（トレジャーコメット横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
+      ]
+    },
+    {
+      "id": "land-shop-513",
+      "name": "グランドエンポーリアム",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-shop-500",
+      "name": "ワールドバザール・コンフェクショナリー",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-shop-556",
+      "name": "ギャグファクトリー／ファイブ・アンド・ダイム",
+      "fields": [
+        "checkedOn"
       ]
     },
     {
@@ -972,6 +1064,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -981,6 +1074,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -990,6 +1084,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -999,6 +1094,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1008,6 +1104,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1017,6 +1114,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1026,6 +1124,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1035,6 +1134,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1044,6 +1144,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1053,6 +1154,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1062,6 +1164,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1071,6 +1174,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1080,6 +1184,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1089,6 +1194,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1098,6 +1204,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1107,6 +1214,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1116,6 +1224,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1125,6 +1234,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1133,7 +1243,7 @@
       "name": "マジックランプシアター",
       "fields": [
         "checkedOn",
-        "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1143,6 +1253,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1152,6 +1263,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1161,6 +1273,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1170,6 +1283,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1179,6 +1293,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1188,6 +1303,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1197,6 +1313,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1206,6 +1323,135 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-905",
+      "name": "ヴィレッジ・グリーティングプレイス",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-904",
+      "name": "“サルードス・アミーゴス！”グリーティングドック",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-901",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-902",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-903",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-921",
+      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-952",
+      "name": "スターブライト・クリスマス",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7404",
+      "name": "スパークリング・ジュビリー・セレブレーション",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-953",
+      "name": "ディズニー・クリスマス・グリーティング",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7405",
+      "name": "【環境演出】スパークリング・ジュビリー・ナイト",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-967",
+      "name": "ビリーヴ！～シー・オブ・ドリームス～",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7604",
+      "name": "ダンス・ザ・グローブ！",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7602",
+      "name": "ドリームス・テイク・フライト",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1214,6 +1460,7 @@
       "name": "カフェ・ポルトフィーノ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1224,6 +1471,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1233,6 +1481,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1242,6 +1491,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1251,6 +1501,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1260,6 +1511,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1268,6 +1520,7 @@
       "name": "リフレスコス",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1277,6 +1530,7 @@
       "name": "ポップコーンワゴン（ソアリン：ファンタスティック・フライト前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1293,6 +1547,7 @@
       "name": "ウォーターサイドテラス",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1303,6 +1558,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1311,6 +1567,7 @@
       "name": "ケープコッド・クックオフ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1320,6 +1577,7 @@
       "name": "ケープコッド・クックオフ（ショーダイニングエリア）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1329,6 +1587,7 @@
       "name": "ケープコッド・コンフェクション",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1338,6 +1597,7 @@
       "name": "スパークリング・ジュビリーワゴン",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1347,6 +1607,7 @@
       "name": "テディ・ルーズヴェルト・ラウンジ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1363,6 +1624,7 @@
       "name": "デランシー・ケータリング",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1373,6 +1635,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1382,6 +1645,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1390,6 +1654,7 @@
       "name": "バーナクル・ビルズ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1399,6 +1664,7 @@
       "name": "ハイタイド・トリート",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1408,6 +1674,7 @@
       "name": "ハドソンリバー・ハーベスト",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1417,6 +1684,7 @@
       "name": "パパダキス・フレッシュフルーツ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1435,6 +1703,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1444,6 +1713,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1452,6 +1722,7 @@
       "name": "ポップコーンワゴン（ドックサイドステージ前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1462,6 +1733,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1470,6 +1742,7 @@
       "name": "ポップコーンワゴン（リバティ・ランディング・ダイナー前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1494,6 +1767,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1502,6 +1776,7 @@
       "name": "ブリーズウェイ・バイツ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1511,6 +1786,7 @@
       "name": "ベイサイド・テイクアウト",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1521,6 +1797,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1529,6 +1806,7 @@
       "name": "ポップコーンワゴン（ホライズンベイ・レストラン横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1545,6 +1823,7 @@
       "name": "エクスペディション・イート",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1554,6 +1833,7 @@
       "name": "トロピック・アルズ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1563,6 +1843,7 @@
       "name": "ミゲルズ・エルドラド・キャンティーナ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1573,6 +1854,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1581,6 +1863,7 @@
       "name": "ユカタン・ベースキャンプ・グリル（テイクアウトカウンター）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1591,6 +1874,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1599,6 +1883,7 @@
       "name": "ポップコーンワゴン（ハンガーステージ横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1623,6 +1908,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1632,6 +1918,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1641,6 +1928,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1650,6 +1938,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1659,6 +1948,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1674,6 +1964,7 @@
       "name": "オープンセサミ",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1684,6 +1975,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1693,6 +1985,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1701,6 +1994,7 @@
       "name": "ポップコーンワゴン（アラビアンコースト前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1718,6 +2012,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1726,6 +2021,7 @@
       "name": "ポップコーンワゴン（コーヴ・オブ・ワンダー横）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1735,6 +2031,7 @@
       "name": "ポップコーンワゴン（スカットルのスクーター前）",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1752,6 +2049,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1760,6 +2058,7 @@
       "name": "ノーチラスギャレー",
       "fields": [
         "checkedOn",
+        "dailySchedules",
         "dailyScheduleCheckedOn",
         "operatingDate"
       ]
@@ -1770,6 +2069,7 @@
       "fields": [
         "checkedOn",
         "operatingDate",
+        "dailySchedules",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -1778,124 +2078,6 @@
       "name": "アイスクリームワゴン（ノーチラスギフト横）",
       "fields": [
         "checkedOn"
-      ]
-    },
-    {
-      "id": "sea-show-952",
-      "name": "スターブライト・クリスマス",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7404",
-      "name": "スパークリング・ジュビリー・セレブレーション",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-953",
-      "name": "ディズニー・クリスマス・グリーティング",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7405",
-      "name": "【環境演出】スパークリング・ジュビリー・ナイト",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-967",
-      "name": "ビリーヴ！～シー・オブ・ドリームス～",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7604",
-      "name": "ダンス・ザ・グローブ！",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7602",
-      "name": "ドリームス・テイク・フライト",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-905",
-      "name": "ヴィレッジ・グリーティングプレイス",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-904",
-      "name": "“サルードス・アミーゴス！”グリーティングドック",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-901",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-902",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-903",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-921",
-      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
-      "fields": [
-        "windows",
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
       ]
     },
     {
@@ -1932,13 +2114,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -2108,81 +2283,114 @@
           "published": false
         },
         "2027-01-01": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
+          "times": [
+            680,
+            925
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
+          "times": [
+            615,
+            860
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
           "times": [],
@@ -3388,13 +3596,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -3648,137 +3849,175 @@
           "published": false
         },
         "2027-01-13": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
+          "times": [
+            645
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
+          "times": [
+            780
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -4844,13 +5083,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -5104,137 +5336,247 @@
           "published": false
         },
         "2027-01-13": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
+          "times": [
+            1120
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
+          "times": [
+            1080,
+            1095,
+            1110,
+            1125,
+            1305
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -6300,13 +6642,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -6488,81 +6823,103 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
           "times": [],
@@ -7768,13 +8125,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -8021,116 +8371,148 @@
           "published": false
         },
         "2027-01-12": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
           "times": [],
@@ -8140,25 +8522,31 @@
           "published": false
         },
         "2027-01-29": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -9224,13 +9612,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -10680,13 +11061,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -12136,13 +12510,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -13592,13 +13959,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -15048,13 +15408,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -16512,21 +16865,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [
-            600,
-            1140
-          ],
-          "windows": [
-            [
-              600,
-              1140
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-08": {
           "times": [
             600,
@@ -16888,221 +17226,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            600,
+            1140
+          ],
+          "windows": [
+            [
+              600,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -18159,6 +18745,405 @@
     },
     {
       "parkId": "land",
+      "name": "キャリッジハウス・リフレッシュメント",
+      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
+      "area": "パーク外",
+      "hasDailySchedule": true,
+      "hasConfirmedSchedule": false,
+      "times": [],
+      "windows": [],
+      "isRange": false,
+      "dailySchedules": {
+        "2026-12-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        }
+      },
+      "dpaListed": false
+    },
+    {
+      "parkId": "land",
       "name": "カメラセンター",
       "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/shop/detail/515/",
       "area": "ワールドバザール",
@@ -18769,195 +19754,6 @@
       "dpaListed": false
     },
     {
-      "parkId": "land",
-      "name": "キャリッジハウス・リフレッシュメント",
-      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
-      "area": "パーク外",
-      "hasDailySchedule": true,
-      "hasConfirmedSchedule": false,
-      "times": [],
-      "windows": [],
-      "isRange": false,
-      "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        }
-      },
-      "dpaListed": false
-    },
-    {
       "parkId": "sea",
       "name": "ディズニーシー・トランジットスチーマーライン（メディテレーニアンハーバー）",
       "sourceUrl": "https://www.tokyodisneyresort.jp/tds/attraction/detail/227/",
@@ -18976,21 +19772,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [
-            540,
-            1245
-          ],
-          "windows": [
-            [
-              540,
-              1245
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-08": {
           "times": [
             540,
@@ -19352,221 +20133,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1095
+          ],
+          "windows": [
+            [
+              540,
+              1095
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1125
+          ],
+          "windows": [
+            [
+              540,
+              1125
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1245
+          ],
+          "windows": [
+            [
+              540,
+              1245
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -20640,21 +21669,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [
-            715,
-            1065
-          ],
-          "windows": [
-            [
-              715,
-              1065
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-08": {
           "times": [
             715,
@@ -21016,221 +22030,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1065
+          ],
+          "windows": [
+            [
+              710,
+              1065
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1065
+          ],
+          "windows": [
+            [
+              710,
+              1065
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1065
+          ],
+          "windows": [
+            [
+              710,
+              1065
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1065
+          ],
+          "windows": [
+            [
+              710,
+              1065
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1065
+          ],
+          "windows": [
+            [
+              710,
+              1065
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            710,
+            1110
+          ],
+          "windows": [
+            [
+              710,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1095
+          ],
+          "windows": [
+            [
+              735,
+              1095
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1125
+          ],
+          "windows": [
+            [
+              735,
+              1125
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            735,
+            1110
+          ],
+          "windows": [
+            [
+              735,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -22296,13 +23558,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -22520,221 +23775,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            900,
+            1110
+          ],
+          "windows": [
+            [
+              900,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            660,
+            1020
+          ],
+          "windows": [
+            [
+              660,
+              1020
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -23808,21 +25311,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-08": {
           "times": [
             540,
@@ -24184,221 +25672,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1110
+          ],
+          "windows": [
+            [
+              540,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1140
+          ],
+          "windows": [
+            [
+              540,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -25472,21 +27208,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-08": {
           "times": [
             540,
@@ -25848,221 +27569,469 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1110
+          ],
+          "windows": [
+            [
+              540,
+              1110
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1140
+          ],
+          "windows": [
+            [
+              540,
+              1140
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
+          "times": [
+            540,
+            1260
+          ],
+          "windows": [
+            [
+              540,
+              1260
+            ]
+          ],
+          "isRange": true,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -27128,13 +29097,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -28584,13 +30546,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -28772,81 +30727,103 @@
           "published": true
         },
         "2027-01-01": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
+          "times": [
+            1230
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
           "times": [],
@@ -30052,13 +32029,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -30305,74 +32275,94 @@
           "published": false
         },
         "2027-01-12": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-13": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-14": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-15": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-16": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-17": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-18": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-19": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-20": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-21": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-22": {
           "times": [],
@@ -30382,39 +32372,49 @@
           "published": false
         },
         "2027-01-23": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-24": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-25": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-26": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-27": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-28": {
           "times": [],
@@ -30424,25 +32424,31 @@
           "published": false
         },
         "2027-01-29": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-30": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-31": {
-          "times": [],
+          "times": [
+            1225
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-02-01": {
           "times": [],
@@ -31508,13 +33514,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -31684,81 +33683,114 @@
           "published": false
         },
         "2027-01-01": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-02": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-03": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-04": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-05": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-06": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-07": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-08": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-09": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-10": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-11": {
-          "times": [],
+          "times": [
+            700,
+            915
+          ],
           "windows": [],
           "isRange": false,
           "closed": false,
-          "published": false
+          "published": true
         },
         "2027-01-12": {
           "times": [],
@@ -32964,13 +34996,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-08": {
           "times": [],
           "windows": [],
@@ -34895,11 +36920,11 @@
   "closures": [
     {
       "parkId": "land",
-      "periods": 43
+      "periods": 42
     },
     {
       "parkId": "sea",
-      "periods": 47
+      "periods": 48
     }
   ],
   "events": [
@@ -34990,7 +37015,7 @@
     }
   ],
   "sourceErrors": [],
-  "checkedAt": "2026-12-06T21:14:46.242520Z",
+  "checkedAt": "2026-12-07T21:18:43.845102Z",
   "status": "complete",
   "lastKnownCatalogueUsed": false
 }
