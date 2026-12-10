@@ -84576,8 +84576,8 @@
           "menuCheckedOn": "2026-12-11",
           "menuSourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/food/336/",
           "menuStatus": "verified",
-          "operatingDate": "2026-12-11",
-          "closedDates": []
+          "closedDates": [],
+          "operatingDate": "2026-12-11"
         },
         {
           "id": "land-restaurant-335",
@@ -184044,9 +184044,9 @@
           "id": "sea-event-e7e7d207d57a",
           "multiplier": 1,
           "multiplierSource": "neutral-until-observed",
-          "name": "ディズニー・ハロウィーン",
+          "name": "ラソス・デ・ラ・ファミリア",
           "startDate": "2027-09-02",
-          "endDate": "2027-10-31",
+          "endDate": "2027-11-02",
           "sourceUrl": "https://www.tokyodisneyresort.jp/tds/event.html",
           "checkedOn": "2026-12-11"
         },
@@ -184077,16 +184077,6 @@
           "name": "ディズニー・ハロウィーン",
           "startDate": "2027-09-02",
           "endDate": "2027-10-31",
-          "sourceUrl": "https://www.tokyodisneyresort.jp/tds/event.html",
-          "checkedOn": "2026-11-18"
-        },
-        {
-          "id": "sea-event-e7e7d207d57a",
-          "multiplier": 1,
-          "multiplierSource": "neutral-until-observed",
-          "name": "ラソス・デ・ラ・ファミリア",
-          "startDate": "2027-09-02",
-          "endDate": "2027-11-02",
           "sourceUrl": "https://www.tokyodisneyresort.jp/tds/event.html",
           "checkedOn": "2026-12-11"
         }
@@ -186472,13 +186462,13 @@
   ],
   "foodMenuUpdate": {
     "checkedOn": "2026-12-11",
-    "checkedAt": "2026-12-10T21:19:03.100249Z",
+    "checkedAt": "2026-12-10T21:30:49.743394Z",
     "checked": 126,
     "updated": 126,
     "errors": [],
     "status": "complete"
   },
-  "fetchedAt": "2026-12-10T21:19:02.776250Z",
+  "fetchedAt": "2026-12-10T21:30:49.424723Z",
   "pipelineVersion": 2,
   "scheduleCoverage": {
     "startDate": "2026-11-18",
@@ -186486,125 +186476,125 @@
   },
   "sourcesChecked": [
     {
-      "url": "https://www.tokyodisneyresort.jp/tdl/greeting/",
-      "fetchedAt": "2026-12-10T21:17:59.503364Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tdl/show/",
-      "fetchedAt": "2026-12-10T21:18:00.326088Z"
-    },
-    {
       "url": "https://www.tokyodisneyresort.jp/tdl/attraction/",
-      "fetchedAt": "2026-12-10T21:18:01.506687Z"
+      "fetchedAt": "2026-12-10T21:29:49.142324Z"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/stop/",
-      "fetchedAt": "2026-12-10T21:18:04.381949Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tdl/shop/list/",
-      "fetchedAt": "2026-12-10T21:18:05.889031Z"
+      "url": "https://www.tokyodisneyresort.jp/tdl/greeting/",
+      "fetchedAt": "2026-12-10T21:29:49.694710Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/restaurant/list/",
-      "fetchedAt": "2026-12-10T21:18:08.034801Z"
+      "fetchedAt": "2026-12-10T21:29:52.701576Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/shop/list/",
+      "fetchedAt": "2026-12-10T21:29:52.715259Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/show/",
+      "fetchedAt": "2026-12-10T21:29:54.659198Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/event.html",
-      "fetchedAt": "2026-12-10T21:18:10.333095Z"
+      "fetchedAt": "2026-12-10T21:29:58.144736Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/stop/",
+      "fetchedAt": "2026-12-10T21:29:58.259026Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar.html",
-      "fetchedAt": "2026-12-10T21:18:11.632770Z"
+      "fetchedAt": "2026-12-10T21:29:58.496307Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/attraction/",
-      "fetchedAt": "2026-12-10T21:18:12.846355Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tds/show/",
-      "fetchedAt": "2026-12-10T21:18:17.652492Z"
+      "fetchedAt": "2026-12-10T21:30:05.127394Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/greeting/",
-      "fetchedAt": "2026-12-10T21:18:18.638365Z"
+      "fetchedAt": "2026-12-10T21:30:05.252998Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tds/show/",
+      "fetchedAt": "2026-12-10T21:30:05.402656Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/restaurant/list/",
-      "fetchedAt": "2026-12-10T21:18:18.975895Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tds/event.html",
-      "fetchedAt": "2026-12-10T21:18:24.564685Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
-      "fetchedAt": "2026-12-10T21:18:24.872713Z"
+      "fetchedAt": "2026-12-10T21:30:10.939037Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/stop/",
-      "fetchedAt": "2026-12-10T21:18:24.917691Z"
+      "fetchedAt": "2026-12-10T21:30:10.944634Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tds/shop/list/",
+      "fetchedAt": "2026-12-10T21:30:11.164455Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tds/event.html",
+      "fetchedAt": "2026-12-10T21:30:16.218038Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar.html",
-      "fetchedAt": "2026-12-10T21:18:31.064627Z"
+      "fetchedAt": "2026-12-10T21:30:16.789303Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202701/",
-      "fetchedAt": "2026-12-10T21:18:37.495612Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202702/",
-      "fetchedAt": "2026-12-10T21:18:37.508809Z"
+      "fetchedAt": "2026-12-10T21:30:24.060768Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202612/",
-      "fetchedAt": "2026-12-10T21:18:38.605598Z"
+      "fetchedAt": "2026-12-10T21:30:24.253621Z"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202703/",
-      "fetchedAt": "2026-12-10T21:18:44.485877Z"
-    },
-    {
-      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202704/",
-      "fetchedAt": "2026-12-10T21:18:44.518969Z"
+      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202702/",
+      "fetchedAt": "2026-12-10T21:30:25.943411Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202705/",
-      "fetchedAt": "2026-12-10T21:18:45.687212Z"
+      "fetchedAt": "2026-12-10T21:30:30.125822Z"
     },
     {
-      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202706/",
-      "fetchedAt": "2026-12-10T21:18:50.312696Z",
-      "status": "no-published-opening-times"
+      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202704/",
+      "fetchedAt": "2026-12-10T21:30:31.314756Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202703/",
+      "fetchedAt": "2026-12-10T21:30:31.980955Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202612/",
-      "fetchedAt": "2026-12-10T21:18:50.779976Z"
+      "fetchedAt": "2026-12-10T21:30:35.972422Z"
+    },
+    {
+      "url": "https://www.tokyodisneyresort.jp/tdl/monthly/calendar/202706/",
+      "fetchedAt": "2026-12-10T21:30:36.186859Z",
+      "status": "no-published-opening-times"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202701/",
-      "fetchedAt": "2026-12-10T21:18:52.271971Z"
+      "fetchedAt": "2026-12-10T21:30:36.507196Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202704/",
-      "fetchedAt": "2026-12-10T21:18:56.453257Z"
+      "fetchedAt": "2026-12-10T21:30:41.510961Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202703/",
-      "fetchedAt": "2026-12-10T21:18:57.516750Z"
+      "fetchedAt": "2026-12-10T21:30:41.615456Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202702/",
-      "fetchedAt": "2026-12-10T21:18:57.583508Z"
+      "fetchedAt": "2026-12-10T21:30:41.893297Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202705/",
-      "fetchedAt": "2026-12-10T21:19:02.555910Z"
+      "fetchedAt": "2026-12-10T21:30:47.416882Z"
     },
     {
       "url": "https://www.tokyodisneyresort.jp/tds/monthly/calendar/202706/",
-      "fetchedAt": "2026-12-10T21:19:02.649583Z",
+      "fetchedAt": "2026-12-10T21:30:49.204959Z",
       "status": "no-published-opening-times"
     }
   ],
@@ -186639,7 +186629,7 @@
   },
   "updateStatus": "complete",
   "refreshAttempt": {
-    "checkedAt": "2026-12-10T21:17:53.229755Z",
+    "checkedAt": "2026-12-10T21:29:44.217885Z",
     "status": "complete",
     "sourceErrors": []
   }
