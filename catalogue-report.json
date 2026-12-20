@@ -1,51 +1,6 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "changed": [
-    {
-      "id": "land-greeting-908",
-      "name": "メインストリート・ハウス前（キャラクターグリーティング）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-916",
-      "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-917",
-      "name": "ウッドチャック・グリーティングトレイル（デイジー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-909",
-      "name": "ミッキーの家とミート・ミッキー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-greeting-890",
-      "name": "ミニーのスタイルスタジオ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
     {
       "id": "land-parade-7003",
       "name": "トイズ・ワンダラス・クリスマス！",
@@ -106,6 +61,52 @@
       "fields": [
         "checkedOn",
         "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-908",
+      "name": "メインストリート・ハウス前（キャラクターグリーティング）",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-916",
+      "name": "ウッドチャック・グリーティングトレイル（ドナルド）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-917",
+      "name": "ウッドチャック・グリーティングトレイル（デイジー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-909",
+      "name": "ミッキーの家とミート・ミッキー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-greeting-890",
+      "name": "ミニーのスタイルスタジオ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
         "dailyScheduleCheckedOn"
       ]
     },
@@ -416,6 +417,27 @@
       ]
     },
     {
+      "id": "land-shop-513",
+      "name": "グランドエンポーリアム",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-shop-500",
+      "name": "ワールドバザール・コンフェクショナリー",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-shop-556",
+      "name": "ギャグファクトリー／ファイブ・アンド・ダイム",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
       "id": "land-snack-317",
       "name": "アイスクリームコーン",
       "fields": [
@@ -428,6 +450,7 @@
       "id": "land-restaurant-300",
       "name": "イーストサイド・カフェ",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailyScheduleCheckedOn"
@@ -616,7 +639,8 @@
       "name": "ポリネシアンテラス・レストラン",
       "fields": [
         "checkedOn",
-        "dailyScheduleCheckedOn"
+        "dailyScheduleCheckedOn",
+        "operatingDate"
       ]
     },
     {
@@ -632,7 +656,6 @@
       "id": "land-popcorn-366",
       "name": "ポップコーンワゴン（カフェ・オーリンズ前）",
       "fields": [
-        "windows",
         "checkedOn",
         "dailyScheduleCheckedOn",
         "operatingDate"
@@ -705,7 +728,6 @@
       "id": "land-popcorn-369",
       "name": "ポップコーンワゴン（カウボーイ・クックハウス前）",
       "fields": [
-        "windows",
         "checkedOn",
         "operatingDate",
         "dailyScheduleCheckedOn"
@@ -751,6 +773,7 @@
       "id": "land-restaurant-349",
       "name": "クイーン・オブ・ハートのバンケットホール",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailyScheduleCheckedOn"
@@ -855,7 +878,6 @@
       "id": "land-popcorn-376",
       "name": "トゥーンポップ",
       "fields": [
-        "windows",
         "checkedOn",
         "dailyScheduleCheckedOn",
         "operatingDate"
@@ -874,7 +896,6 @@
       "id": "land-popcorn-380",
       "name": "ポップ・ア・ロット・ポップコーン",
       "fields": [
-        "windows",
         "checkedOn",
         "dailyScheduleCheckedOn",
         "operatingDate"
@@ -944,27 +965,6 @@
         "checkedOn",
         "dailyScheduleCheckedOn",
         "operatingDate"
-      ]
-    },
-    {
-      "id": "land-shop-513",
-      "name": "グランドエンポーリアム",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-shop-500",
-      "name": "ワールドバザール・コンフェクショナリー",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-shop-556",
-      "name": "ギャグファクトリー／ファイブ・アンド・ダイム",
-      "fields": [
-        "checkedOn"
       ]
     },
     {
@@ -1203,123 +1203,6 @@
     {
       "id": "sea-attraction-223",
       "name": "センター・オブ・ジ・アース",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-952",
-      "name": "スターブライト・クリスマス",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7404",
-      "name": "スパークリング・ジュビリー・セレブレーション",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-953",
-      "name": "ディズニー・クリスマス・グリーティング",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7405",
-      "name": "【環境演出】スパークリング・ジュビリー・ナイト",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-967",
-      "name": "ビリーヴ！～シー・オブ・ドリームス～",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7604",
-      "name": "ダンス・ザ・グローブ！",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-show-7602",
-      "name": "ドリームス・テイク・フライト",
-      "fields": [
-        "checkedOn",
-        "showTimesDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-905",
-      "name": "ヴィレッジ・グリーティングプレイス",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-904",
-      "name": "“サルードス・アミーゴス！”グリーティングドック",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-901",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-902",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-903",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-921",
-      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
       "fields": [
         "checkedOn",
         "operatingDate",
@@ -1898,6 +1781,124 @@
       ]
     },
     {
+      "id": "sea-show-952",
+      "name": "スターブライト・クリスマス",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7404",
+      "name": "スパークリング・ジュビリー・セレブレーション",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-953",
+      "name": "ディズニー・クリスマス・グリーティング",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7405",
+      "name": "【環境演出】スパークリング・ジュビリー・ナイト",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-967",
+      "name": "ビリーヴ！～シー・オブ・ドリームス～",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7604",
+      "name": "ダンス・ザ・グローブ！",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-show-7602",
+      "name": "ドリームス・テイク・フライト",
+      "fields": [
+        "checkedOn",
+        "showTimesDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-905",
+      "name": "ヴィレッジ・グリーティングプレイス",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-904",
+      "name": "“サルードス・アミーゴス！”グリーティングドック",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-901",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-902",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-903",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-921",
+      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "operatingDate",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
       "id": "sea-shop-601",
       "name": "エンポーリオ",
       "fields": [
@@ -1931,13 +1932,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -3329,13 +3323,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -4732,13 +4719,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -6207,13 +6187,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -7606,13 +7579,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -9009,13 +8975,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -10374,13 +10333,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -11739,13 +11691,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -13104,13 +13049,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -14469,13 +14407,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -15842,21 +15773,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [
-            600,
-            1140
-          ],
-          "windows": [
-            [
-              600,
-              1140
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-21": {
           "times": [
             600,
@@ -17542,321 +17458,6 @@
     },
     {
       "parkId": "land",
-      "name": "キャリッジハウス・リフレッシュメント",
-      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
-      "area": "パーク外",
-      "hasDailySchedule": true,
-      "hasConfirmedSchedule": false,
-      "times": [],
-      "windows": [],
-      "isRange": false,
-      "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-02": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-03": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-04": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-05": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-06": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-07": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-08": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-09": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-10": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-11": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-12": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-13": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-14": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-15": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-16": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-17": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-18": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-19": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-21": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-22": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-23": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-24": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-25": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-26": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-27": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-28": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-29": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        }
-      },
-      "dpaListed": false
-    },
-    {
-      "parkId": "land",
       "name": "カメラセンター",
       "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/shop/detail/515/",
       "area": "ワールドバザール",
@@ -18467,6 +18068,314 @@
       "dpaListed": false
     },
     {
+      "parkId": "land",
+      "name": "キャリッジハウス・リフレッシュメント",
+      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
+      "area": "パーク外",
+      "hasDailySchedule": true,
+      "hasConfirmedSchedule": false,
+      "times": [],
+      "windows": [],
+      "isRange": false,
+      "dailySchedules": {
+        "2026-12-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2026-12-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        }
+      },
+      "dpaListed": false
+    },
+    {
       "parkId": "sea",
       "name": "ディズニーシー・トランジットスチーマーライン（メディテレーニアンハーバー）",
       "sourceUrl": "https://www.tokyodisneyresort.jp/tds/attraction/detail/227/",
@@ -18485,21 +18394,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [
-            540,
-            1245
-          ],
-          "windows": [
-            [
-              540,
-              1245
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-21": {
           "times": [
             540,
@@ -20202,21 +20096,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [
-            715,
-            1065
-          ],
-          "windows": [
-            [
-              715,
-              1065
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-21": {
           "times": [
             715,
@@ -21911,13 +21790,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -23580,21 +23452,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-21": {
           "times": [
             540,
@@ -25297,21 +25154,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2026-12-21": {
           "times": [
             540,
@@ -27006,13 +26848,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -28371,13 +28206,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -29770,13 +29598,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -31171,13 +30992,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -32569,13 +32383,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-20": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2026-12-21": {
           "times": [],
           "windows": [],
@@ -34409,7 +34216,7 @@
   "closures": [
     {
       "parkId": "land",
-      "periods": 43
+      "periods": 41
     },
     {
       "parkId": "sea",
@@ -34504,7 +34311,7 @@
     }
   ],
   "sourceErrors": [],
-  "checkedAt": "2026-12-19T21:24:44.159685Z",
+  "checkedAt": "2026-12-20T21:22:32.921487Z",
   "status": "complete",
   "lastKnownCatalogueUsed": false
 }
