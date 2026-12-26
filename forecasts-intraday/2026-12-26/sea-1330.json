@@ -1,0 +1,1 @@
+{"schemaVersion":1,"date":"2026-12-26","parkId":"sea","minute":810,"issuedAt":"2026-12-26T02:53:04.905Z","baselineIssuedAt":"2026-12-25T17:15:35.166Z","source":"queue-times","evidence":{"rides":25,"agreeing":22,"offset":-5.5},"rows":[{"activityId":"sea-attraction-230","wait":27}]}
