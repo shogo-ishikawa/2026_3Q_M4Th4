@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "changed": [
     {
       "id": "land-greeting-908",
       "name": "メインストリート・ハウス前（キャラクターグリーティング）",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailySchedules",
@@ -55,6 +56,7 @@
       "id": "land-parade-7000",
       "name": "ディズニー・ハーモニー・イン・カラー",
       "fields": [
+        "showTimes",
         "checkedOn",
         "showTimesDate",
         "dailySchedules",
@@ -75,6 +77,7 @@
       "id": "land-show-985",
       "name": "ジャンボリミッキー！レッツ・ダンス！",
       "fields": [
+        "showTimes",
         "checkedOn",
         "showTimesDate",
         "dailySchedules",
@@ -85,6 +88,7 @@
       "id": "land-show-895",
       "name": "ミッキーのマジカルミュージックワールド",
       "fields": [
+        "showTimes",
         "checkedOn",
         "showTimesDate",
         "dailySchedules",
@@ -95,6 +99,7 @@
       "id": "land-show-7204",
       "name": "The D-Groovationz4 Live: Happy! Funky! Groovy! Tour",
       "fields": [
+        "showTimes",
         "checkedOn",
         "showTimesDate",
         "dailySchedules",
@@ -102,571 +107,10 @@
       ]
     },
     {
-      "id": "land-snack-317",
-      "name": "アイスクリームコーン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-300",
-      "name": "イーストサイド・カフェ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-cafe-304",
-      "name": "グレートアメリカン・ワッフルカンパニー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-cafe-316",
-      "name": "スウィートハート・カフェ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-306",
-      "name": "センターストリート・コーヒーハウス",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-303",
-      "name": "リフレッシュメントコーナー",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-313",
-      "name": "れすとらん北齋",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-494",
-      "name": "フードブース（アドベンチャーランド側）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules"
-      ]
-    },
-    {
-      "id": "land-snack-495",
-      "name": "フードブース（トゥモローランド側）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-374",
-      "name": "ポップコーンワゴン（スウィートハート・カフェ前）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-cafe-321",
-      "name": "カフェ・オーリンズ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-323",
-      "name": "クリスタルパレス・レストラン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-327",
-      "name": "ザ・ガゼーボ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-331",
-      "name": "スキッパーズ・ギャレー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-334",
-      "name": "スクウィーザーズ・トロピカル・ジュースバー",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-332",
-      "name": "チャイナボイジャー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-305",
-      "name": "パークサイドワゴン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-318",
-      "name": "ブルーバイユー・レストラン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-330",
-      "name": "フレッシュフルーツオアシス",
-      "fields": [
-        "checkedOn",
-        "dailySchedules"
-      ]
-    },
-    {
-      "id": "land-snack-333",
-      "name": "ボイラールーム・バイツ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-326",
-      "name": "ポリネシアンテラス・レストラン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-322",
-      "name": "ロイヤルストリート・ベランダ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-366",
-      "name": "ポップコーンワゴン（カフェ・オーリンズ前）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-373",
-      "name": "ポップコーンワゴン（ザ・ガゼーボ横）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-499",
-      "name": "カウボーイ・クックハウス",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-339",
-      "name": "キャンプ・ウッドチャック・キッチン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-336",
-      "name": "ザ・ダイヤモンドホースシュー",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-338",
-      "name": "ハングリーベア・レストラン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-335",
-      "name": "プラザパビリオン・レストラン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-337",
-      "name": "ペコスビル・カフェ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-369",
-      "name": "ポップコーンワゴン（カウボーイ・クックハウス前）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-368",
-      "name": "ポップコーンワゴン（トレーディングポスト横）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-344",
-      "name": "グランマ・サラのキッチン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-345",
-      "name": "ラケッティのラクーンサルーン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-346",
-      "name": "キャプテンフックス・ギャレー",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-349",
-      "name": "クイーン・オブ・ハートのバンケットホール",
-      "fields": [
-        "windows",
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-347",
-      "name": "トルバドールタバン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-350",
-      "name": "ビレッジペイストリー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-397",
-      "name": "マジカルマーケット",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-cafe-290",
-      "name": "ラ・タベルヌ・ド・ガストン",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-291",
-      "name": "ル・フウズ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-292",
-      "name": "ル・プティポッパー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-371",
-      "name": "ポップコーンワゴン（イッツ・ア・スモールワールド前）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-372",
-      "name": "ポップコーンワゴン（プーさんのハニーハント前）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-391",
-      "name": "アイスクリームワゴン（ファンタジーランド・フォレストシアター横）",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-snack-390",
-      "name": "アイスクリームワゴン（ラ・タベルヌ・ド・ガストン横）",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-snack-364",
-      "name": "トゥーントーン・トリート",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-376",
-      "name": "トゥーンポップ",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-restaurant-362",
-      "name": "ヒューイ・デューイ・ルーイのグッドタイム・カフェ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-380",
-      "name": "ポップ・ア・ロット・ポップコーン",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-snack-363",
-      "name": "ミッキーのトレーラー",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-snack-354",
-      "name": "ソフトランディング",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-357",
-      "name": "トゥモローランド・テラス",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-353",
-      "name": "パン・ギャラクティック・ピザ・ポート",
-      "fields": [
-        "checkedOn",
-        "dailySchedules"
-      ]
-    },
-    {
-      "id": "land-popcorn-293",
-      "name": "ビッグポップ",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "land-restaurant-352",
-      "name": "プラズマ・レイズ・ダイナー",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
-      "id": "land-popcorn-378",
-      "name": "ポッピングステーション",
-      "fields": [
-        "checkedOn"
-      ]
-    },
-    {
-      "id": "land-popcorn-375",
-      "name": "ポップコーンワゴン（トレジャーコメット横）",
-      "fields": [
-        "checkedOn",
-        "dailySchedules",
-        "dailyScheduleCheckedOn",
-        "operatingDate"
-      ]
-    },
-    {
       "id": "land-attraction-151",
       "name": "オムニバス",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailySchedules",
@@ -1025,6 +469,573 @@
       ]
     },
     {
+      "id": "land-snack-317",
+      "name": "アイスクリームコーン",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-300",
+      "name": "イーストサイド・カフェ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-cafe-304",
+      "name": "グレートアメリカン・ワッフルカンパニー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-cafe-316",
+      "name": "スウィートハート・カフェ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-306",
+      "name": "センターストリート・コーヒーハウス",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-303",
+      "name": "リフレッシュメントコーナー",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-313",
+      "name": "れすとらん北齋",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-494",
+      "name": "フードブース（アドベンチャーランド側）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules"
+      ]
+    },
+    {
+      "id": "land-snack-495",
+      "name": "フードブース（トゥモローランド側）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-374",
+      "name": "ポップコーンワゴン（スウィートハート・カフェ前）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-cafe-321",
+      "name": "カフェ・オーリンズ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-323",
+      "name": "クリスタルパレス・レストラン",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-327",
+      "name": "ザ・ガゼーボ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-331",
+      "name": "スキッパーズ・ギャレー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-334",
+      "name": "スクウィーザーズ・トロピカル・ジュースバー",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-332",
+      "name": "チャイナボイジャー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-305",
+      "name": "パークサイドワゴン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-318",
+      "name": "ブルーバイユー・レストラン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-330",
+      "name": "フレッシュフルーツオアシス",
+      "fields": [
+        "checkedOn",
+        "dailySchedules"
+      ]
+    },
+    {
+      "id": "land-snack-333",
+      "name": "ボイラールーム・バイツ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-326",
+      "name": "ポリネシアンテラス・レストラン",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-322",
+      "name": "ロイヤルストリート・ベランダ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-366",
+      "name": "ポップコーンワゴン（カフェ・オーリンズ前）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-373",
+      "name": "ポップコーンワゴン（ザ・ガゼーボ横）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-499",
+      "name": "カウボーイ・クックハウス",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-339",
+      "name": "キャンプ・ウッドチャック・キッチン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-336",
+      "name": "ザ・ダイヤモンドホースシュー",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-338",
+      "name": "ハングリーベア・レストラン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-335",
+      "name": "プラザパビリオン・レストラン",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-337",
+      "name": "ペコスビル・カフェ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-369",
+      "name": "ポップコーンワゴン（カウボーイ・クックハウス前）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-368",
+      "name": "ポップコーンワゴン（トレーディングポスト横）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-344",
+      "name": "グランマ・サラのキッチン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-345",
+      "name": "ラケッティのラクーンサルーン",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-346",
+      "name": "キャプテンフックス・ギャレー",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-349",
+      "name": "クイーン・オブ・ハートのバンケットホール",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-347",
+      "name": "トルバドールタバン",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-350",
+      "name": "ビレッジペイストリー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-397",
+      "name": "マジカルマーケット",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-cafe-290",
+      "name": "ラ・タベルヌ・ド・ガストン",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-291",
+      "name": "ル・フウズ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-292",
+      "name": "ル・プティポッパー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-371",
+      "name": "ポップコーンワゴン（イッツ・ア・スモールワールド前）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-372",
+      "name": "ポップコーンワゴン（プーさんのハニーハント前）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-391",
+      "name": "アイスクリームワゴン（ファンタジーランド・フォレストシアター横）",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-snack-390",
+      "name": "アイスクリームワゴン（ラ・タベルヌ・ド・ガストン横）",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-snack-364",
+      "name": "トゥーントーン・トリート",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-376",
+      "name": "トゥーンポップ",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-restaurant-362",
+      "name": "ヒューイ・デューイ・ルーイのグッドタイム・カフェ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-380",
+      "name": "ポップ・ア・ロット・ポップコーン",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-snack-363",
+      "name": "ミッキーのトレーラー",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-snack-354",
+      "name": "ソフトランディング",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-357",
+      "name": "トゥモローランド・テラス",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-353",
+      "name": "パン・ギャラクティック・ピザ・ポート",
+      "fields": [
+        "checkedOn",
+        "dailySchedules"
+      ]
+    },
+    {
+      "id": "land-popcorn-293",
+      "name": "ビッグポップ",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "land-restaurant-352",
+      "name": "プラズマ・レイズ・ダイナー",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
+      "id": "land-popcorn-378",
+      "name": "ポッピングステーション",
+      "fields": [
+        "checkedOn"
+      ]
+    },
+    {
+      "id": "land-popcorn-375",
+      "name": "ポップコーンワゴン（トレジャーコメット横）",
+      "fields": [
+        "checkedOn",
+        "dailySchedules",
+        "dailyScheduleCheckedOn",
+        "operatingDate"
+      ]
+    },
+    {
       "id": "sea-attraction-230",
       "name": "ヴェネツィアン・ゴンドラ",
       "fields": [
@@ -1058,6 +1069,7 @@
       "id": "sea-attraction-245",
       "name": "フォートレス・エクスプロレーション“ザ・レオナルドチャレンジ”",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailySchedules",
@@ -1298,6 +1310,7 @@
       "id": "sea-show-7404",
       "name": "スパークリング・ジュビリー・セレブレーション",
       "fields": [
+        "showTimes",
         "checkedOn",
         "showTimesDate",
         "dailySchedules",
@@ -1345,24 +1358,64 @@
       ]
     },
     {
-      "id": "sea-shop-601",
-      "name": "エンポーリオ",
+      "id": "sea-greeting-905",
+      "name": "ヴィレッジ・グリーティングプレイス",
       "fields": [
-        "checkedOn"
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
       ]
     },
     {
-      "id": "sea-shop-629",
-      "name": "アーント・ペグズ・ヴィレッジストア",
+      "id": "sea-greeting-904",
+      "name": "“サルードス・アミーゴス！”グリーティングドック",
       "fields": [
-        "checkedOn"
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
       ]
     },
     {
-      "id": "sea-shop-621",
-      "name": "マクダックス・デパートメントストア",
+      "id": "sea-greeting-901",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
       "fields": [
-        "checkedOn"
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-902",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-903",
+      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
+      "fields": [
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
+      ]
+    },
+    {
+      "id": "sea-greeting-921",
+      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
+      "fields": [
+        "windows",
+        "checkedOn",
+        "operatingDate",
+        "dailySchedules",
+        "dailyScheduleCheckedOn"
       ]
     },
     {
@@ -1379,6 +1432,7 @@
       "id": "sea-cafe-411",
       "name": "ゴンドリエ・スナック",
       "fields": [
+        "windows",
         "checkedOn",
         "operatingDate",
         "dailySchedules",
@@ -1991,63 +2045,24 @@
       ]
     },
     {
-      "id": "sea-greeting-905",
-      "name": "ヴィレッジ・グリーティングプレイス",
+      "id": "sea-shop-601",
+      "name": "エンポーリオ",
       "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
+        "checkedOn"
       ]
     },
     {
-      "id": "sea-greeting-904",
-      "name": "“サルードス・アミーゴス！”グリーティングドック",
+      "id": "sea-shop-629",
+      "name": "アーント・ペグズ・ヴィレッジストア",
       "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
+        "checkedOn"
       ]
     },
     {
-      "id": "sea-greeting-901",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミッキー）",
+      "id": "sea-shop-621",
+      "name": "マクダックス・デパートメントストア",
       "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-902",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ミニー）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-903",
-      "name": "ミッキー＆フレンズ・グリーティングトレイル（ドナルド）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
-      ]
-    },
-    {
-      "id": "sea-greeting-921",
-      "name": "ディズニーシー・プラザ（キャラクターグリーティング）",
-      "fields": [
-        "checkedOn",
-        "operatingDate",
-        "dailySchedules",
-        "dailyScheduleCheckedOn"
+        "checkedOn"
       ]
     }
   ],
@@ -2058,28 +2073,14 @@
       "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/show/detail/958/",
       "area": "パークワイド",
       "hasDailySchedule": true,
-      "hasConfirmedSchedule": false,
-      "times": [],
+      "hasConfirmedSchedule": true,
+      "times": [
+        680,
+        925
+      ],
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [
-            680,
-            925
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             680,
@@ -3369,6 +3370,223 @@
           "isRange": false,
           "closed": false,
           "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
         }
       },
       "dpaListed": false
@@ -3384,20 +3602,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -4695,6 +4899,223 @@
           "isRange": false,
           "closed": false,
           "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
         }
       },
       "dpaListed": true
@@ -4710,20 +5131,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -6093,6 +6500,223 @@
           "isRange": false,
           "closed": false,
           "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
         }
       },
       "dpaListed": false
@@ -6110,24 +6734,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            1230
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            1230
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             1230
@@ -7402,6 +8008,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -7422,20 +8245,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -8728,6 +9537,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -8748,20 +9774,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -10016,6 +11028,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -10036,20 +11265,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -11309,239 +12524,218 @@
           "isRange": false,
           "closed": false,
           "published": false
-        }
-      },
-      "dpaListed": false
-    },
-    {
-      "parkId": "land",
-      "name": "キャリッジハウス・リフレッシュメント",
-      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
-      "area": "パーク外",
-      "hasDailySchedule": true,
-      "hasConfirmedSchedule": false,
-      "times": [],
-      "windows": [],
-      "isRange": false,
-      "dailySchedules": {
-        "2026-12-31": {
+        },
+        "2027-07-01": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-01": {
+        "2027-07-02": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-02": {
+        "2027-07-03": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-03": {
+        "2027-07-04": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-04": {
+        "2027-07-05": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-05": {
+        "2027-07-06": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-06": {
+        "2027-07-07": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-07": {
+        "2027-07-08": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-08": {
+        "2027-07-09": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-09": {
+        "2027-07-10": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-10": {
+        "2027-07-11": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-11": {
+        "2027-07-12": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-12": {
+        "2027-07-13": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-13": {
+        "2027-07-14": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-14": {
+        "2027-07-15": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-15": {
+        "2027-07-16": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-16": {
+        "2027-07-17": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-17": {
+        "2027-07-18": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-18": {
+        "2027-07-19": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-19": {
+        "2027-07-20": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-20": {
+        "2027-07-21": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-21": {
+        "2027-07-22": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-22": {
+        "2027-07-23": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-23": {
+        "2027-07-24": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-24": {
+        "2027-07-25": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-25": {
+        "2027-07-26": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-26": {
+        "2027-07-27": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-27": {
+        "2027-07-28": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-28": {
+        "2027-07-29": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-29": {
+        "2027-07-30": {
           "times": [],
           "windows": [],
           "isRange": false,
           "closed": false,
           "published": false
         },
-        "2027-01-30": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-31": {
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -11562,20 +12756,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -12830,6 +14010,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -12850,20 +14247,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -14118,6 +15501,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -14138,20 +15738,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -15406,6 +16992,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -15434,36 +17237,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            600,
-            1140
-          ],
-          "windows": [
-            [
-              600,
-              1140
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            600,
-            1140
-          ],
-          "windows": [
-            [
-              600,
-              1140
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             600,
@@ -16958,6 +18731,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -17579,6 +19569,230 @@
       "dpaListed": false
     },
     {
+      "parkId": "land",
+      "name": "キャリッジハウス・リフレッシュメント",
+      "sourceUrl": "https://www.tokyodisneyresort.jp/tdl/restaurant/detail/307/",
+      "area": "パーク外",
+      "hasDailySchedule": true,
+      "hasConfirmedSchedule": false,
+      "times": [],
+      "windows": [],
+      "isRange": false,
+      "dailySchedules": {
+        "2027-01-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-01-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        }
+      },
+      "dpaListed": false
+    },
+    {
       "parkId": "sea",
       "name": "ディズニーシー・トランジットスチーマーライン（メディテレーニアンハーバー）",
       "sourceUrl": "https://www.tokyodisneyresort.jp/tds/attraction/detail/227/",
@@ -17597,36 +19811,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            540,
-            1245
-          ],
-          "windows": [
-            [
-              540,
-              1245
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            540,
-            1245
-          ],
-          "windows": [
-            [
-              540,
-              1245
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             540,
@@ -19121,6 +21305,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -19138,47 +21539,17 @@
       "hasDailySchedule": true,
       "hasConfirmedSchedule": true,
       "times": [
-        715,
+        710,
         1065
       ],
       "windows": [
         [
-          715,
+          710,
           1065
         ]
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            715,
-            1065
-          ],
-          "windows": [
-            [
-              715,
-              1065
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            710,
-            1065
-          ],
-          "windows": [
-            [
-              710,
-              1065
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             710,
@@ -20673,6 +23044,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -20701,36 +23289,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            660,
-            1020
-          ],
-          "windows": [
-            [
-              660,
-              1020
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            660,
-            1020
-          ],
-          "windows": [
-            [
-              660,
-              1020
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             660,
@@ -22225,6 +24783,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -22253,36 +25028,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             540,
@@ -23777,6 +26522,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -23805,36 +26767,6 @@
       ],
       "isRange": true,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            540,
-            1260
-          ],
-          "windows": [
-            [
-              540,
-              1260
-            ]
-          ],
-          "isRange": true,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             540,
@@ -25334,6 +28266,223 @@
           "isRange": false,
           "closed": false,
           "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
         }
       },
       "dpaListed": false
@@ -25349,20 +28498,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -26617,6 +29752,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -26639,24 +29991,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [
-            1230
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
-        "2027-01-01": {
-          "times": [
-            1230
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             1230
@@ -27931,6 +31265,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -27951,20 +31502,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -29255,6 +32792,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -29270,28 +33024,14 @@
       "sourceUrl": "https://www.tokyodisneyresort.jp/tds/show/detail/961/",
       "area": "メディテレーニアンハーバー",
       "hasDailySchedule": true,
-      "hasConfirmedSchedule": false,
-      "times": [],
+      "hasConfirmedSchedule": true,
+      "times": [
+        700,
+        915
+      ],
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [
-            700,
-            915
-          ],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": true
-        },
         "2027-01-02": {
           "times": [
             700,
@@ -30576,6 +34316,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -30596,20 +34553,6 @@
       "windows": [],
       "isRange": false,
       "dailySchedules": {
-        "2026-12-31": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
-        "2027-01-01": {
-          "times": [],
-          "windows": [],
-          "isRange": false,
-          "closed": false,
-          "published": false
-        },
         "2027-01-02": {
           "times": [],
           "windows": [],
@@ -31864,6 +35807,223 @@
           "published": false
         },
         "2027-06-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-01": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-02": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-03": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-04": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-05": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-06": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-07": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-08": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-09": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-10": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-11": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-12": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-13": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-14": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-15": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-16": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-17": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-18": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-19": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-20": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-21": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-22": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-23": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-24": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-25": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-26": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-27": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-28": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-29": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-30": {
+          "times": [],
+          "windows": [],
+          "isRange": false,
+          "closed": false,
+          "published": false
+        },
+        "2027-07-31": {
           "times": [],
           "windows": [],
           "isRange": false,
@@ -32444,7 +36604,7 @@
     }
   ],
   "sourceErrors": [],
-  "checkedAt": "2026-12-30T21:13:24.186986Z",
+  "checkedAt": "2027-01-01T21:17:13.409166Z",
   "status": "complete",
   "lastKnownCatalogueUsed": false
 }
